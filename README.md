@@ -76,6 +76,7 @@ _Products that examine or test models for security issues of various kinds._
 - [Advai](https://www.advai.co.uk) - Automates the tasks of stress-testing, red-teaming, and evaluating your AI systems for critical failure.
 - [Mindgard AI](https://mindgard.ai) - Identifies and remediates risks across AI models, GenAI, LLMs along with AI-powered apps and chatbots.
 - [Protect AI ModelScan](https://protectai.com/modelscan) - Scan models for serialization attacks. [![code](https://img.shields.io/github/license/protectai/modelscan)](https://github.com/protectai/modelscan)
+- [promptfoo](https://promptfoo.dev) - LLM red teaming and model security scanner. Includes modelaudit for detecting malicious code and backdoors in ML models. [![code](https://img.shields.io/github/license/promptfoo/promptfoo)](https://github.com/promptfoo/promptfoo)
 - [Protect AI Guardian](https://protectai.com/guardian) - Scan models for security issues or policy violations with auditing and reporting.
 
 ## Prompt Firewall and Redaction
