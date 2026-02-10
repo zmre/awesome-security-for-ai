@@ -68,6 +68,7 @@ _Products that examine or test models for security issues of various kinds._
 - [Plexiglass](https://github.com/kortex-labs/plexiglass) - A toolkit for detecting and protecting against vulnerabilities in Large Language Models (LLMs). ![code](https://img.shields.io/github/license/kortex-labs/plexiglass)
 - [PurpleLlama](https://github.com/facebookresearch/PurpleLlama) - Set of tools from Meta to assess and improve LLM security. ![code](https://img.shields.io/github/license/facebookresearch/PurpleLlama)
 - [Garak](https://garak.ai/) - A LLM vulnerability scanner. [![code](https://img.shields.io/github/license/leondz/garak)](https://github.com/leondz/garak/)
+- [PwnClaw](https://pwnclaw.com) - AI agent security testing platform — 112 attacks across 14 categories. No API keys needed; CI/CD API and GitHub Action. [![code](https://img.shields.io/github/license/ClawdeRaccoon/pwnclaw)](https://github.com/ClawdeRaccoon/pwnclaw)
 - [CalypsoAI Platform](https://calypsoai.com/platform/) - Platform for testing and launching LLM applications securely.
 - [Lakera Red](https://www.lakera.ai/ai-red-teaming) - Automated safety and security assessments for your GenAI applications.
 - [jailbreak-evaluation](https://github.com/controllability/jailbreak-evaluation) - Python package for language model jailbreak evaluation. ![code](https://img.shields.io/github/license/controllability/jailbreak-evaluation)
