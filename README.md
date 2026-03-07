@@ -78,6 +78,8 @@ _Products that examine or test models for security issues of various kinds._
 - [Protect AI ModelScan](https://protectai.com/modelscan) - Scan models for serialization attacks. [![code](https://img.shields.io/github/license/protectai/modelscan)](https://github.com/protectai/modelscan)
 - [Protect AI Guardian](https://protectai.com/guardian) - Scan models for security issues or policy violations with auditing and reporting.
 
+- [ClawAudit](https://clauwdit.4worlds.dev) - Static security analyzer for OpenClaw AI agent skills. Scans SKILL.md files for prompt injection, credential exfiltration, obfuscated payloads, and dangerous capability combinations. Free API. [Report: State of OpenClaw Security](https://clauwdit.4worlds.dev/report)
+
 ## Prompt Firewall and Redaction
 
 _Products that intercept prompts and responses and apply security or privacy rules to them. We've blended two categories here because some prompt firewalls just redact private data (and then reidentify in the response) while others focus on identifying and blocking attacks like injection attacks or stopping data leaks. Many of the products in this category do all of the above, which is why they've been combined._
