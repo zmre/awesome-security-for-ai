@@ -59,6 +59,7 @@ _Products that specifically track AI projects and produce reports to meet variou
 - [Cranium AI Exposure Management Solution](https://www.cranium.ai) - Provide visibility into an AI system, characterize attack surfaces, and assess vulnerabilities in an organization.
 - [CredoAI](https://www.credo.ai) - AI governance, risk, and compliance for the AI-powered enterprise.
 - [DynamoEval](https://dynamo.ai/platform/dynamoeval) - Provides automated stress testing of AI systems and autogenerates documentation needed for regulatory audits.
+- [SidClaw](https://sidclaw.com) -- Approval and accountability layer for AI agents with identity, policy engine, human approval workflows, and tamper-proof hash-chain audit trail. [![code](https://img.shields.io/github/license/sidclawhq/platform)](https://github.com/sidclawhq/platform/)
 
 ## Model Testing
 
